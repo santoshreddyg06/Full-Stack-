@@ -395,6 +395,10 @@ p {
 }
 
 /* Generic Section Spacing */
+main section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
 .section {
   padding-block: clamp(3rem, 6vw, 5rem);
 }
