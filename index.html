@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sora &amp; Clay is an architectural interior and spatial design studio crafting calm residential, hospitality, and workspace environments."
+    />
+    <title>Sora &amp; Clay — Architectural Interior &amp; Spatial Design</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='4' fill='%23a47864' stroke='%231f1c1a' stroke-width='2'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-bar">
+        <a class="brand" href="#top" aria-label="Sora and Clay Studio Home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Sora &amp; Clay</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Open navigation menu"
+        >
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+        </button>
+
+        <nav
+          id="primary-navigation"
+          class="site-nav"
+          aria-label="Primary navigation"
+        >
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#overview">Overview</a></li>
+            <li><a class="nav-link" href="#work">Selected Work</a></li>
+            <li><a class="nav-link" href="#practice">Materiality</a></li>
+            <li>
+              <a class="nav-link" href="#estimator">Scope &amp; Inquiry</a>
+            </li>
+          </ul>
+          <a class="btn btn-primary nav-cta" href="#estimator"
+            >Book Consultation</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="overview" class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-layout">
+          <div class="hero-content">
+            <p class="section-eyebrow">Bengaluru · Architectural Interiors</p>
+            <h1 id="hero-heading">
+              Spaces shaped by daylight, honest timber, and quiet proportion.
+            </h1>
+            <p class="hero-lead">
+              Sora &amp; Clay designs residential homes, boutique hospitality
+              rooms, and creative studios grounded in natural stone, limewash
+              plaster, and tactile craftsmanship.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">Explore Selected Work</a>
+              <a class="btn btn-secondary" href="#estimator"
+                >Estimate Project Scope</a
+              >
+            </div>
+
+            <dl class="studio-metrics" aria-label="Studio overview figures">
+              <div class="metric-item">
+                <dt>Completed Spaces</dt>
+                <dd>42 Projects</dd>
+              </div>
+              <div class="metric-item">
+                <dt>Practice Focus</dt>
+                <dd>Homes &amp; Hospitality</dd>
+              </div>
+              <div class="metric-item">
+                <dt>Studio Base</dt>
+                <dd>Indiranagar, Bengaluru</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-media">
+            <img
+              src="assets/images/hero-living.jpg"
+              alt="Sunlit living room with limewash plaster walls, warm oak joinery, terracotta linen sofa, and tall black-framed windows"
+              width="1200"
+              height="900"
+              loading="eager"
+            />
+            <figcaption>
+              Ashford Residence — Living Pavilion, completed 2025
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="work" class="section" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">Portfolio</p>
+              <h2 id="work-heading">Selected Works</h2>
+            </div>
+
+            <div
+              class="filter-controls"
+              role="group"
+              aria-label="Filter projects by category"
+            >
+              <button
+                class="filter-btn is-active"
+                type="button"
+                data-category="all"
+                aria-pressed="true"
+              >
+                All
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-category="residential"
+                aria-pressed="false"
+              >
+                Residential
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-category="hospitality"
+                aria-pressed="false"
+              >
+                Hospitality
+              </button>
+              <button
+                class="filter-btn"
+                type="button"
+                data-category="workspace"
+                aria-pressed="false"
+              >
+                Workspace
+              </button>
+            </div>
+          </div>
+
+          <p class="sr-only" id="filter-status" aria-live="polite">
+            Showing all 3 projects.
+          </p>
+
+          <div class="projects-grid">
+            <div class="project-slot project-slot-featured">
+              <article class="project-card" data-category="residential">
+                <div class="project-media-wrap">
+                  <img
+                    src="assets/images/project-courtyard.jpg"
+                    alt="Contemporary courtyard dining room with oak table, sculpted wooden chairs, and glass doors opening to natural light"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="tag">Residential</span>
+                    <span>2,850 sq ft · 2025</span>
+                  </div>
+                  <h3>Vana Courtyard House</h3>
+                  <p>
+                    An inward-looking family home organized around a shaded
+                    limestone dining court, hand-troweled plaster walls, and
+                    custom white-oak cabinetry.
+                  </p>
+                  <button
+                    class="text-link-btn"
+                    type="button"
+                    data-project-id="vana-courtyard"
+                  >
+                    View case study
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <div class="project-slot">
+              <article class="project-card" data-category="hospitality">
+                <div class="project-media-wrap">
+                  <img
+                    src="assets/images/project-hospitality.jpg"
+                    alt="Minimalist coffee bar with fluted walnut counter, pale plaster walls, and warm pendant illumination"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="tag">Hospitality</span>
+                    <span>1,400 sq ft · 2025</span>
+                  </div>
+                  <h3>Kori Listening Cafe</h3>
+                  <p>
+                    Acoustic plaster ceilings, fluted walnut service counters,
+                    and diffused glass pendants designed for slow daytime
+                    service.
+                  </p>
+                  <button
+                    class="text-link-btn"
+                    type="button"
+                    data-project-id="kori-cafe"
+                  >
+                    View case study
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <div class="project-slot">
+              <article class="project-card" data-category="workspace">
+                <div class="project-media-wrap">
+                  <img
+                    src="assets/images/project-workspace.jpg"
+                    alt="Quiet architectural studio workspace with pale oak communal table, woven pinboards, and natural clerestory daylight"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="project-body">
+                  <div class="project-meta">
+                    <span class="tag">Workspace</span>
+                    <span>3,100 sq ft · 2024</span>
+                  </div>
+                  <h3>Aarav Textile Atelier</h3>
+                  <p>
+                    A north-lit design archive and studio featuring modular oak
+                    worktables, acoustic linen pinboards, and quiet meeting
+                    rooms.
+                  </p>
+                  <button
+                    class="text-link-btn"
+                    type="button"
+                    data-project-id="aarav-atelier"
+                  >
+                    View case study
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="practice"
+        class="section section-surface"
+        aria-labelledby="practice-heading"
+      >
+        <div class="container practice-grid">
+          <figure class="practice-media">
+            <img
+              src="assets/images/studio-materials.jpg"
+              alt="Curated studio material palette with brushed oak timber, unglazed terracotta clay tile, pale blue glazed ceramic, linen swatch, and brass detail"
+              width="1200"
+              height="900"
+              loading="lazy"
+            />
+            <figcaption>
+              Material library curated for daylight aging and low-VOC finishes.
+            </figcaption>
+          </figure>
+
+          <div class="practice-content">
+            <p class="section-eyebrow">Materiality &amp; Method</p>
+            <h2 id="practice-heading">
+              Grounded finishes tested in real morning and afternoon light.
+            </h2>
+            <p class="section-intro">
+              Every project begins with physical material boards and spatial
+              proportion studies before a single drawing enters site execution.
+            </p>
+
+            <div
+              class="material-tabs"
+              role="tablist"
+              aria-label="Core studio materials"
+            >
+              <button
+                class="material-tab is-active"
+                type="button"
+                role="tab"
+                id="tab-mocha"
+                aria-selected="true"
+                aria-controls="material-panel"
+                data-material="mocha"
+              >
+                <span class="swatch swatch-mocha" aria-hidden="true"></span>
+                Mocha Clay &amp; Oak
+              </button>
+              <button
+                class="material-tab"
+                type="button"
+                role="tab"
+                id="tab-ethereal"
+                aria-selected="false"
+                aria-controls="material-panel"
+                data-material="ethereal"
+              >
+                <span class="swatch swatch-ethereal" aria-hidden="true"></span>
+                Ethereal Ceramic
+              </button>
+              <button
+                class="material-tab"
+                type="button"
+                role="tab"
+                id="tab-moonlit"
+                aria-selected="false"
+                aria-controls="material-panel"
+                data-material="moonlit"
+              >
+                <span class="swatch swatch-moonlit" aria-hidden="true"></span>
+                Moonlit Limewash
+              </button>
+            </div>
+
+            <div
+              id="material-panel"
+              class="material-detail"
+              role="tabpanel"
+              aria-labelledby="tab-mocha"
+            >
+              <h3 id="material-title">Mocha Clay &amp; Brushed Oak</h3>
+              <p id="material-description">
+                Unglazed mineral terracotta and matte-oiled European oak bring
+                tactile warmth to dining joinery, acoustic wall slats, and
+                custom seating frames.
+              </p>
+              <dl class="material-specs">
+                <div>
+                  <dt>Primary Application</dt>
+                  <dd id="material-application">
+                    Custom millwork &amp; hearth walls
+                  </dd>
+                </div>
+                <div>
+                  <dt>Surface Finish</dt>
+                  <dd id="material-finish">
+                    Matte oil &amp; raw kiln-fired clay
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="estimator"
+        class="section"
+        aria-labelledby="estimator-heading"
+      >
+        <div class="container inquiry-layout">
+          <div class="estimator-panel">
+            <p class="section-eyebrow">Planning Tool</p>
+            <h2 id="estimator-heading">Space &amp; Timeline Estimator</h2>
+            <p class="section-intro">
+              Configure your approximate floor area and service tier to preview
+              typical design duration and deliverables before submitting a
+              brief.
+            </p>
+
+            <div class="estimator-controls">
+              <div class="field-group">
+                <span class="field-label">Space Type</span>
+                <div
+                  class="segmented-control"
+                  role="group"
+                  aria-label="Estimator space type"
+                >
+                  <button
+                    class="seg-btn is-active"
+                    type="button"
+                    data-est-type="residential"
+                  >
+                    Residential
+                  </button>
+                  <button
+                    class="seg-btn"
+                    type="button"
+                    data-est-type="hospitality"
+                  >
+                    Hospitality
+                  </button>
+                  <button
+                    class="seg-btn"
+                    type="button"
+                    data-est-type="workspace"
+                  >
+                    Workspace
+                  </button>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <div class="range-header">
+                  <label class="field-label" for="area-range"
+                    >Approximate Floor Area</label
+                  >
+                  <output id="area-output" for="area-range">1,800 sq ft</output>
+                </div>
+                <input
+                  id="area-range"
+                  type="range"
+                  min="400"
+                  max="4500"
+                  step="100"
+                  value="1800"
+                />
+                <div class="range-scale" aria-hidden="true">
+                  <span>400 sq ft</span>
+                  <span>4,500 sq ft</span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="scope-select"
+                  >Service Scope</label
+                >
+                <select id="scope-select">
+                  <option value="concept">
+                    Concept &amp; Material Direction
+                  </option>
+                  <option value="full" selected>
+                    Full Interior Architecture
+                  </option>
+                  <option value="turnkey">Turnkey Spatial Delivery</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="estimate-summary" aria-live="polite">
+              <div class="estimate-stat">
+                <span class="estimate-label"
+                  >Estimated Design &amp; Documentation</span
+                >
+                <strong id="estimate-weeks">10–12 weeks</strong>
+              </div>
+              <div class="estimate-stat">
+                <span class="estimate-label">Included Deliverables</span>
+                <p id="estimate-deliverables">
+                  Spatial layout, 3D daylight studies, millwork drawings, and
+                  curated material board.
+                </p>
+              </div>
+              <button
+                id="apply-estimate-btn"
+                class="btn btn-secondary"
+                type="button"
+              >
+                Use These Details in Inquiry
+              </button>
+            </div>
+          </div>
+
+          <aside class="inquiry-panel" aria-labelledby="inquiry-heading">
+            <h2 id="inquiry-heading">Request a Consultation</h2>
+            <p class="panel-subtitle">
+              Share your site details. We respond to all new studio inquiries
+              within two business days.
+            </p>
+
+            <form id="consultation-form" novalidate>
+              <div class="form-field">
+                <label for="client-name"
+                  >Full Name <span aria-hidden="true">*</span></label
+                >
+                <input
+                  id="client-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="e.g., Ananya Sharma"
+                  required
+                  aria-describedby="error-name"
+                />
+                <p class="field-error" id="error-name" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="client-email"
+                  >Email Address <span aria-hidden="true">*</span></label
+                >
+                <input
+                  id="client-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="name@example.com"
+                  required
+                  aria-describedby="error-email"
+                />
+                <p class="field-error" id="error-email" role="alert"></p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="project-type"
+                    >Project Type <span aria-hidden="true">*</span></label
+                  >
+                  <select
+                    id="project-type"
+                    name="projectType"
+                    required
+                    aria-describedby="error-type"
+                  >
+                    <option value="residential">Residential</option>
+                    <option value="hospitality">Hospitality</option>
+                    <option value="workspace">Workspace</option>
+                  </select>
+                  <p class="field-error" id="error-type" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="project-area"
+                    >Area (sq ft) <span aria-hidden="true">*</span></label
+                  >
+                  <input
+                    id="project-area"
+                    name="area"
+                    type="number"
+                    min="200"
+                    max="25000"
+                    value="1800"
+                    required
+                    aria-describedby="error-area"
+                  />
+                  <p class="field-error" id="error-area" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <div class="range-header">
+                  <label for="project-notes"
+                    >Project Brief <span aria-hidden="true">*</span></label
+                  >
+                  <span class="char-counter" id="notes-counter">0 / 400</span>
+                </div>
+                <textarea
+                  id="project-notes"
+                  name="notes"
+                  rows="4"
+                  maxlength="400"
+                  placeholder="Tell us about your site location, target timeline, and spatial goals..."
+                  required
+                  aria-describedby="error-notes"
+                ></textarea>
+                <p class="field-error" id="error-notes" role="alert"></p>
+              </div>
+
+              <button class="btn btn-primary btn-full" type="submit">
+                Submit Project Inquiry
+              </button>
+
+              <div
+                id="form-success"
+                class="form-success"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <p class="brand-name">Sora &amp; Clay</p>
+          <p class="footer-copy">
+            100 Feet Road, Indiranagar, Bengaluru 560038
+          </p>
+          <p class="footer-copy">hello@soraclay.in · +91 80 4120 8890</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#overview">Overview</a>
+          <a href="#work">Selected Work</a>
+          <a href="#practice">Materiality</a>
+          <a href="#estimator">Scope &amp; Inquiry</a>
+        </nav>
+
+        <div class="footer-meta">
+          <p>Mon–Fri, 10:00 AM – 6:30 PM IST</p>
+          <a class="back-to-top" href="#top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog
+      id="project-dialog"
+      class="project-dialog"
+      aria-labelledby="dialog-title"
+    >
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <span class="tag" id="dialog-category">Residential</span>
+          <button
+            id="dialog-close"
+            class="dialog-close-btn"
+            type="button"
+            aria-label="Close project details"
+          >
+            Close
+          </button>
+        </div>
+
+        <img
+          id="dialog-image"
+          class="dialog-image"
+          src=""
+          alt=""
+          width="1200"
+          height="900"
+        />
+
+        <div class="dialog-body">
+          <h2 id="dialog-title">Project Title</h2>
+          <p id="dialog-summary" class="dialog-summary"></p>
+          <dl class="dialog-specs">
+            <div>
+              <dt>Floor Area</dt>
+              <dd id="dialog-area"></dd>
+            </div>
+            <div>
+              <dt>Completed</dt>
+              <dd id="dialog-year"></dd>
+            </div>
+            <div>
+              <dt>Key Materials</dt>
+              <dd id="dialog-materials"></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="scripts/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "sora-and-clay",
+  "version": "1.0.0",
+  "description": "Sora & Clay — Responsive architectural interior and spatial design web application built with HTML5, CSS3, and Vanilla JavaScript",
+  "private": true,
+  "scripts": {
+    "dev": "live-server --port=3000",
+    "start": "live-server --port=3000",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^3.4.2"
+  }
+}
