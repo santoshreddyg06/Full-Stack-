@@ -151,6 +151,14 @@ describe("Sora & Clay Backend REST API", () => {
     assert.ok(createdBody.data.id);
     assert.ok(createdBody.data.estimatedWeeks);
 
+    // Verify record is actually persisted in MongoDB
+    const savedConsultation = await Consultation.findById(
+      createdBody.data.id
+    ).lean();
+    assert.ok(savedConsultation);
+    assert.equal(savedConsultation.email, "ananya@example.com");
+    assert.equal(savedConsultation.area, 2200);
+
     // Duplicate check -> 409 Conflict
     const dupRes = await fetch(`${baseUrl}/api/consultations`, {
       method: "POST",
@@ -218,6 +226,10 @@ describe("Sora & Clay Backend REST API", () => {
     assert.equal(body.success, true);
     assert.ok(body.data.id);
 
+    const savedContact = await Contact.findById(body.data.id).lean();
+    assert.ok(savedContact);
+    assert.equal(savedContact.email, "rohan@example.com");
+
     const dupRes = await fetch(`${baseUrl}/api/contact`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -236,6 +248,27 @@ describe("Sora & Clay Backend REST API", () => {
       }),
     });
     assert.equal(badRes.status, 422);
+  });
+
+  it("Serves existing Sora & Clay frontend and enforces CORS allowlist", async () => {
+    const htmlRes = await fetch(`${baseUrl}/`);
+    const html = await htmlRes.text();
+    assert.equal(htmlRes.status, 200);
+    assert.ok(html.includes('id="consultation-form"'));
+
+    const allowedCors = await fetch(`${baseUrl}/api/projects`, {
+      headers: { Origin: "http://localhost:3000" },
+    });
+    assert.equal(allowedCors.status, 200);
+    assert.equal(
+      allowedCors.headers.get("access-control-allow-origin"),
+      "http://localhost:3000"
+    );
+
+    const blockedCors = await fetch(`${baseUrl}/api/projects`, {
+      headers: { Origin: "https://untrusted.example.com" },
+    });
+    assert.equal(blockedCors.status, 403);
   });
 
   it("Unmatched API route returns 404 JSON", async () => {
