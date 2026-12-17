@@ -1,95 +1,42 @@
-# Sora & Clay — Decode Labs Full-Stack Development
+# Sora & Clay — Architectural Interior & Spatial Design (Task 1: Frontend)
 
-Full-stack web application for **Sora & Clay**, an architectural interior and spatial design studio based in Bengaluru.
+A mobile-first responsive web application for **Sora & Clay**, an architectural interior and spatial design studio, built with semantic **HTML5**, **CSS3**, and **Vanilla JavaScript** with zero CSS or JavaScript frameworks.
 
-This repository contains both phases of the project:
+> **Backend & Full-Stack Version (Task 2):** The Node.js, Express, MongoDB, and Mongoose backend integrated with this frontend lives in [Task-2_GotikaSantoshReddy](https://github.com/santoshreddyg06/Task-2_GotikaSantoshReddy).
 
-| Project | Description | Guide |
-|---|---|---|
-| **Project 1** | Responsive frontend built with semantic HTML5, CSS3 (Grid, Flexbox, Container Queries), and Vanilla JavaScript | [Project - 1/README.md](./Project%20-%201/README.md) |
-| **Project 2** | Complete Node.js, Express.js, MongoDB, and Mongoose backend seamlessly integrated with the existing Sora & Clay frontend | [Project - 2/README.md](./Project%20-%202/README.md) |
+## Highlights
 
----
+- **Design Palette:** Mocha Mousse (`#A47864`), Ethereal Blue (`#B7DCEB`), Moonlit Grey (`#F2F0EA`), and balanced warm neutrals
+- **Typography:** `Montserrat` (headings) and `Open Sans` (body), weights `400`, `600`, and `700`, scaled fluidly with CSS `clamp()`
+- **Responsive Layout:** Mobile-first CSS Grid & Flexbox across mobile (`320px–767px`), tablet (`768px–1023px`), and desktop (`1024px+`), plus CSS `@container` queries for featured portfolio cards
+- **Interactive Features:**
+  - Sticky header with accessible mobile menu drawer and `IntersectionObserver` active-section highlighting
+  - Portfolio category filters (`All`, `Residential`, `Hospitality`, `Workspace`) with live status announcements
+  - Native `<dialog>` case-study modal with keyboard `Escape` handling and focus restoration
+  - Interactive materiality tab switcher (`Mocha Clay & Oak`, `Ethereal Ceramic`, `Moonlit Limewash`)
+  - Live Space & Timeline Estimator that pre-populates the consultation inquiry form
+  - Client-side form validation with accessible error messages and submission summary
 
-## Tech Stack
+## Project Structure
 
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript (Fetch API, accessible `<dialog>`, ARIA live feedback)
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB, Mongoose
-- **Configuration & Security:** `dotenv`, `cors`, server-side validation & sanitization, rate limiting, centralized error handling
-- **Testing:** Node.js native test runner (`node --test`)
+- `index.html` — Semantic HTML5 document structure
+- `styles/main.css` — Mobile-first responsive CSS3, Grid, Flexbox, and Container Queries
+- `scripts/app.js` — Vanilla JavaScript interactions and form validation
+- `assets/images/` — Architectural interior and material photography assets
+- `package.json` — Development tooling (`live-server`, `prettier`)
 
----
+## Running Locally
 
-## Repository Structure
-
-```text
-.
-├── Project - 1/          # Phase 1: Static responsive Sora & Clay frontend
-│   ├── index.html
-│   ├── styles/main.css
-│   ├── scripts/app.js
-│   ├── assets/images/
-│   └── README.md
-└── Project - 2/          # Phase 2: Full-stack app (Express API + MongoDB + integrated frontend)
-    ├── public/           # Integrated Sora & Clay frontend
-    ├── src/
-    │   ├── config/       # Environment & MongoDB connection setup
-    │   ├── controllers/  # Request handlers
-    │   ├── middleware/   # Validation, rate limiting, error handling
-    │   ├── models/       # Mongoose schemas (Project, Service, Material, Consultation, Contact)
-    │   ├── routes/       # Express REST API routers
-    │   ├── seeds/        # Idempotent database seed data
-    │   ├── utils/        # ApiError, asyncHandler, sanitization helpers
-    │   └── app.js
-    ├── tests/            # Automated REST API & validation test suite
-    ├── server.js
-    ├── .env.example
-    └── README.md
+```bash
+npm install
+npm run dev
 ```
 
----
+This starts a local development server on `http://localhost:3000` with live reload.
 
-## Quick Start (Project 2 Full-Stack App)
+To check or apply code formatting:
 
-1. **Navigate to Project 2 and install dependencies:**
-   ```bash
-   cd "Project - 2"
-   npm install
-   ```
-
-2. **Configure environment variables:**
-   Copy `Project - 2/.env.example` to `Project - 2/.env` and set `MONGODB_URI` (local MongoDB or MongoDB Atlas).
-
-3. **Ensure MongoDB is running, then seed & start the server:**
-   ```bash
-   npm run seed
-   npm start
-   ```
-   *(Initial seeding also runs automatically on server startup if collections are empty.)*
-
-4. **Open in your browser:**
-   ```text
-   http://localhost:5000
-   ```
-
-5. **Run automated API tests:**
-   ```bash
-   npm test
-   ```
-
----
-
-## Core REST API Endpoints
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| `GET` | `/api/health` | Server & MongoDB health check |
-| `GET` | `/api/projects` | List portfolio projects (optional `?category=residential\|hospitality\|workspace`) |
-| `GET` | `/api/projects/:id` | Retrieve full case study details by MongoDB ObjectId |
-| `GET` | `/api/services` | Retrieve studio service tiers & estimator parameters |
-| `GET` | `/api/materials` | Retrieve studio materiality library entries |
-| `POST` | `/api/consultations` | Validate, deduplicate, and store consultation requests |
-| `POST` | `/api/contact` | Validate, deduplicate, and store general studio inquiries |
-
-For detailed request/response payloads, validation rules, database schemas, and Postman testing steps, see [Project - 2/README.md](./Project%20-%202/README.md).
+```bash
+npm run format:check
+npm run format
+```
